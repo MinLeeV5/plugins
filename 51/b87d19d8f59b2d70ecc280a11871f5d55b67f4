@@ -1,0 +1,31 @@
+plugins/minleev5/paseo-deck.json
+  1e713ac4fdff6995 6-7,12,21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.7",
+  "base_commit_sha": "51b87d19d8f59b2d70ecc280a11871f5d55b67f4",
+  "prompts": {
+    "1e713ac4fdff6995": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "2d06b230-02a3-4d8e-812c-95c62ccb2452",
+        "model": "gemini-flash-worker-agy"
+      },
+      "human_author": "李伟民 <liweimin@cvte.com>",
+      "messages": [],
+      "total_additions": 4,
+      "total_deletions": 48,
+      "accepted_lines": 4,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.cvte.com/cas/aa587dd6329a0cfa234b3889423f92f94f449c967b4c0f3ac703d92ef668545d",
+      "token_usage": {
+        "input_tokens": 2348024,
+        "output_tokens": 238352,
+        "cache_read_tokens": 45107682,
+        "cache_creation_tokens": null,
+        "total_cost": null
+      }
+    }
+  }
+}
